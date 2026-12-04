@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Contact Pinoy Trails or reach a guide directly.">
+<title>Contact – Pinoy Trails</title>
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip btn btn-warning" href="#main">Skip to content</a>
+<nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+ <div class="container">
+  <a class="navbar-brand fw-bold" href="index.html"><img src="images/logo.svg" alt="" width="28" height="28" class="me-1">Pinoy Trails</a>
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="guides.html">Guides</a></li><li class="nav-item"><a class="nav-link" href="rates.html">Rate Estimator</a></li><li class="nav-item"><a class="nav-link" href="accreditation.html">Accreditation &amp; Tips</a></li><li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li></ul></div>
+ </div>
+</nav>
+<main id="main" class="container py-4" tabindex="-1">
+<h1 class="mb-3">Contact Us</h1><div class="row g-4"><div class="col-md-6">
+ <form id="cf" novalidate>
+  <div class="mb-3"><label class="form-label" for="cn">Name</label><input id="cn" class="form-control" required><div class="invalid-feedback">Please enter your name.</div></div>
+  <div class="mb-3"><label class="form-label" for="ce">Email</label><input id="ce" type="email" class="form-control" required><div class="invalid-feedback">Enter a valid email.</div></div>
+  <div class="mb-3"><label class="form-label" for="cm">Message</label><textarea id="cm" rows="4" class="form-control" required minlength="10"></textarea><div class="invalid-feedback">Message must be at least 10 characters.</div></div>
+  <button class="btn btn-primary">Send message</button></form>
+ <div id="ok" class="alert alert-success mt-3 d-none" role="status">Thank you! (Demo form: no message was actually sent.)</div></div>
+ <div class="col-md-6"><h2 class="h5">Guide contact details</h2><ul class="list-unstyled" id="guide-contacts"></ul></div></div>
+</main>
+<footer class="border-top py-4 mt-4 text-center text-body-secondary small">
+ <div class="container">© 2026 Pinoy Trails · Sample student project. Guide profiles, rates and testimonials are fictional examples.</div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

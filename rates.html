@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Estimate a tour cost by guide, group size and hours.">
+<title>Rate Estimator – Pinoy Trails</title>
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip btn btn-warning" href="#main">Skip to content</a>
+<nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+ <div class="container">
+  <a class="navbar-brand fw-bold" href="index.html"><img src="images/logo.svg" alt="" width="28" height="28" class="me-1">Pinoy Trails</a>
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="guides.html">Guides</a></li><li class="nav-item"><a class="nav-link active" href="rates.html" aria-current="page">Rate Estimator</a></li><li class="nav-item"><a class="nav-link" href="accreditation.html">Accreditation &amp; Tips</a></li><li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul></div>
+ </div>
+</nav>
+<main id="main" class="container py-4" tabindex="-1">
+<h1 class="mb-3">Rate Estimator</h1><div class="row g-4"><div class="col-md-6">
+ <div class="mb-3"><label class="form-label" for="eg">Guide</label><select id="eg" class="form-select"></select></div>
+ <div class="mb-3"><label class="form-label" for="eh">Hours: <strong id="hv"></strong></label><input id="eh" type="range" class="form-range" min="1" max="10" value="4"></div>
+ <div class="mb-3"><label class="form-label" for="ep">Group size: <strong id="pv2"></strong></label><input id="ep" type="range" class="form-range" min="1" max="15" value="2"></div>
+ <p class="small text-body-secondary">Estimate: hourly rate × hours, plus 10% of the base for each guest beyond 4. Final prices are agreed with the guide.</p></div>
+ <div class="col-md-6"><div class="card text-bg-primary"><div class="card-body" id="res" role="status"></div></div></div></div>
+</main>
+<footer class="border-top py-4 mt-4 text-center text-body-secondary small">
+ <div class="container">© 2026 Pinoy Trails · Sample student project. Guide profiles, rates and testimonials are fictional examples.</div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/rates.js"></script>
+</body>
+</html>

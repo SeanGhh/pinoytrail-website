@@ -1,0 +1,8 @@
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+.hero{background:linear-gradient(135deg,#0b5a7a,#2a9d8f);color:#fff;border-radius:1rem}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:2rem;flex:none}
+.tile{border:0;padding:0;border-radius:.75rem;overflow:hidden;width:100%;cursor:pointer;background:none}
+.tile img{width:100%;height:auto;display:block}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:9999}
+.card-hover{transition:.15s}.card-hover:hover{transform:translateY(-2px);box-shadow:0 .5rem 1rem rgba(0,0,0,.15)}
